@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Bitácora de Campo Wiki — Geografía y Patrimonio de Panamá</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    // Configuración de paleta cromática: verde selva profundo, esmeralda, dorado cálido y arena
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Merriweather', 'serif'],
+          },
+          colors: {
+            selva: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+              950: '#14532d',
+            },
+            dorado: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+            },
+            arena: {
+              50: '#faf8f2',
+              100: '#f3efe2',
+              200: '#e6dec8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__background">
+                <img src="imag8.jpeg" alt="Farmer working in agricultural field at sunset" class="hero__bg-image">
+                <div class="hero__overlay"></div>
+            </div>
+
+<body class="bg-arena-50 text-[#0f172a] font-sans antialiased selection:bg-selva-200 selection:text-selva-900">
+
+  <!-- Contenedor de notificaciones tipo toast -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-xs sm:max-w-sm no-print"></div>
+
+  <!-- Encabezado de Bitácora Personal Wiki -->
+  <header class="sticky top-0 z-40 bg-[#064e3b] text-white border-b border-selva-800 shadow-lg no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <!-- Identidad de la Bitácora -->
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-selva-500 to-dorado-500 p-0.5 shadow-md shrink-0">
+            <div class="w-full h-full bg-[#064e3b] rounded-[14px] flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-dorado-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-md bg-dorado-500/20 border border-dorado-400/40 text-dorado-300 text-[10px] font-extrabold uppercase tracking-widest">
+                Bitácora Personal Wiki · Autor Ilena Sánchez
+              </span>
+              <span class="hidden sm:inline text-xs text-selva-200">Summit Rainforest · Gamboa · Camino de Cruces</span>
+            </div>
+            <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-white leading-tight mt-0.5">
+              Mi Bitácora de Campo — Geografía y Patrimonio Territorial de Panamá
+            </h1>
+          </div>
+        </div>
+
+        <!-- Acciones rápidas -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button
+            onclick="window.print()"
+            class="px-3.5 py-2 rounded-xl bg-selva-950/70 hover:bg-selva-800 text-selva-100 border border-selva-700 font-bold text-xs transition flex items-center gap-1.5"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span>Imprimir / PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Barra de navegación entre secciones y estaciones -->
+      <nav class="flex items-center gap-1.5 overflow-x-auto pt-3 mt-3 border-t border-selva-800/80 text-xs">
+        <a href="#ficha-autor" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Ficha Personal
+        </a>
+        <a href="#estacion-1" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 1 · Sendero
+        </a>
+        <a href="#estacion-2" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 2 · Mariposario
+        </a>
+        <a href="#estacion-3" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 3 · Ranario
+        </a>
+        <a href="#estacion-4" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 4 · Perezosos
+        </a>
+        <a href="#estacion-5" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 5 · Camino de Cruces
+        </a>
+        <a href="#estacion-6" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 6 · Corredor Férreo
+        </a>
+        <a href="#galeria-evidencia" class="px-3 py-1.5 rounded-lg bg-dorado-500/20 border border-dorado-400/40 text-dorado-300 font-bold hover:bg-dorado-500/30 transition shrink-0">
+          📷 Galería de Evidencia
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8">
+
+    <!-- Ficha Personal del Autor Único -->
+    <section id="ficha-autor" class="bg-white rounded-2xl border border-arena-200 shadow-sm p-5 sm:p-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 mb-4 border-b border-arena-200">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-selva-700 block">
+            Registro Individual de Campo
+          </span>
+          <h2 class="font-serif text-lg sm:text-xl font-bold text-slate-900">
+            Mi Ficha de Observación Geográfica y Ambiental
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+            Todo el análisis, las opiniones, la investigación integrada y las fotografías de esta bitácora corresponden a mi recorrido y criterio personal.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div>
+          <span class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">
+            Mi Nombre / Identificación
+          </span>
+          <p
+            id="meta-autor"
+            class="w-full rounded-xl border border-arena-200 bg-arena-50 px-3.5 py-2.5 text-sm font-medium text-slate-900"
+          >
+            Ilena Sánchez 8-1060-1560
+          </p>
+        </div>
+        <div>
+          <span class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">
+            Fecha de la Gira
+          </span>
+          <p
+            id="meta-fecha"
+            class="w-full rounded-xl border border-arena-200 bg-arena-50 px-3.5 py-2.5 text-sm font-medium text-slate-900"
+          >
+            13/11/206
+          </p>
+        </div>
+        <div>
+          <span class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">
+            Sector Recorrido
+          </span>
+          <p
+            id="meta-sector"
+            class="w-full rounded-xl border border-arena-200 bg-arena-50 px-3.5 py-2.5 text-sm font-medium text-slate-900"
+          >
+            Summit Rainforest · Gamboa · Camino de Cruces, Panamá
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENEDOR DE ESTACIONES 1 A 6 -->
+    <div id="stations-container" class="space-y-8">
+      <!-- Renderizado por JavaScript -->
+    </div>
+
+    <!-- GALERÍA GENERAL DE EVIDENCIA FOTOGRÁFICA DE CAMPO -->
+    <section id="galeria-evidencia" class="bg-white rounded-2xl border border-arena-200 shadow-sm p-5 sm:p-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-arena-200">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-selva-700 block">
+            Archivo Visual Personal
+          </span>
+          <h2 class="font-serif text-xl font-bold text-slate-900">
+            Galería de Evidencia Fotográfica de Campo
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+            Fotografías captadas en el recorrido y clasificadas por estación.
+          </p>
+        </div>
+      </div>
+
+      <!-- Filtros por estación -->
+      <div id="gallery-filters" class="flex items-center gap-2 overflow-x-auto pb-3 mb-5 no-print">
+        <!-- Renderizado por JS -->
+      </div>
+
+      <!-- Cuadrícula de fotografías -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Renderizado por JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="border-t border-arena-200 bg-white py-6 mt-10 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div class="font-bold text-[#064e3b]">
+        Mi Bitácora de Campo Personal Wiki · Geografía de Panamá
+      </div>
+      <div>
+        Summit Rainforest · Gamboa · Camino de Cruces · Corredor Ferroviario
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // EVIDENCIA FOTOGRÁFICA REAL INTEGRADA (16 IMÁGENES DE CAMPO)
+    // =========================================================================
+    const BASE_PHOTOS = [
+      {
+        id: "img-1",
+        src: "imag1.jpeg",
+        stationId: 4,
+        stationLabel: "Estación 4 · Centro de Rescate de Perezosos",
+        title: "Mural de perezoso y flora/fauna tropical en Summit Rainforest",
+        caption: "Mural de perezoso y fauna/flora tropical en Summit Rainforest Resort, que enlaza la educación visual del entorno con el rescate y rehabilitación de fauna silvestre."
+      },
+      {
+        id: "img-2",
+        src: "imag2.jpeg",
+        stationId: 3,
+        stationLabel: "Estación 3 · Ranario / Est. 1 Sendero Interpretativo",
+        title: "Panel educativo 'Frog Metamorphosis' y permiso ANAM",
+        caption: "Panel educativo 'Frog Metamorphosis (Metamorfosis de la rana)' junto con el permiso de zoocriadero de mariposas y ranas aprobado por ANAM."
+      },
+      {
+        id: "img-3",
+        src: "imag3.jpeg",
+        stationId: 3,
+        stationLabel: "Estación 3 · Ranario",
+        title: "Rana dardo venenosa azul con manchas oscuras",
+        caption: "Rana dardo venenosa azul con manchas oscuras sobre corteza y entorno húmedo, observada en el área de anfibios como ejemplo de coloración aposemática."
+      },
+      {
+        id: "img-4",
+        src: "imag4.jpeg",
+        stationId: 2,
+        stationLabel: "Estación 2 / Estación 4 · Biodiversidad y Manejo",
+        title: "Iguana verde sobre viga bajo malla de protección",
+        caption: "Iguana verde posada en viga bajo malla en el recinto de fauna, útil para analizar el manejo en cautiverio/exhibición, la seguridad del recinto y la conservación."
+      },
+      {
+        id: "img-5",
+        src: "imag5.jpeg",
+        stationId: 2,
+        stationLabel: "Estación 2 · Mariposario",
+        title: "Mariposa naranja y negra en el suelo del mariposario",
+        caption: "Mariposa naranja y negra con manchas claras posada sobre el suelo y vegetación baja del sendero/mariposario."
+      },
+      {
+        id: "img-6",
+        src: "imag6.jpeg",
+        stationId: 2,
+        stationLabel: "Estación 2 · Mariposario",
+        title: "Mariposa verde y negra alimentándose en rodajas de piña",
+        caption: "Mariposa verde y negra (tipo Siproeta stelenes / malachite) alimentándose sobre rodajas de piña en mesa de madera dentro del mariposario."
+      },
+      {
+        id: "img-7",
+        src: "imag7.jpeg",
+        stationId: 2,
+        stationLabel: "Estación 2 · Mariposario",
+        title: "Mariposa verde y negra en rodaja de piña sobre madera",
+        caption: "Mariposa verde y negra alimentándose en rodaja de piña sobre superficie de madera; también capté esta escena en mi grabación de campo video_1.mp4."
+      },
+      {
+        id: "img-8",
+        src: "imag8.jpeg",
+        stationId: 4,
+        stationLabel: "Estación 4 · Centro de Rescate de Perezosos",
+        title: "Afiche informativo 'Gavilán Zancón (Rupornis magnirostris)'",
+        caption: "Afiche informativo 'Gavilán Zancón (Rupornis magnirostris)' recuperado en el Refugio de Vida Silvestre Jason, evidenciando rescate, rehabilitación y turismo responsable."
+      },
+      {
+        id: "img-9",
+        src: "imag12.jpeg",
+        stationId: 4,
+        stationLabel: "Estación 4 · Centro de Rescate de Perezosos",
+        title: "Rótulo 'Centro De Rescate Y Rehabilitación De Perezosos'",
+        caption: "Señalización del Centro de Rescate y Rehabilitación de Perezosos (Sloth Rescue and Rehabilitation Center) en Summit Rainforest Golf Resort, con aprobación del Ministerio de Ambiente."
+      },
+      {
+        id: "img-10",
+        src: "imag13.jpeg",
+        stationId: 6,
+        stationLabel: "Estación 6 · Corredor Ferroviario de Gamboa",
+        title: "Vía férrea sobre balasto rodeada de vegetación tropical",
+        caption: "Tramo del corredor ferroviario con rieles sobre balasto de piedra y franja de vegetación a ambos lados bajo cielo despejado."
+      },
+      {
+        id: "img-11",
+        src: "imag14.jpeg",
+        stationId: 3,
+        stationLabel: "Estación 3 · Ranario",
+        title: "Anfibio de tonos cobrizos y marrones sobre hojarasca",
+        caption: "Anfibio con coloración cobriza/marrón y manchas oscuras en las extremidades sobre suelo y hojas secas."
+      },
+      {
+        id: "img-12",
+        src: "imag15.jpeg",
+        stationId: 1,
+        stationLabel: "Estación 1 · Sendero Interpretativo",
+        title: "Árbol de gran porte con raíces tablares y dosel boscoso",
+        caption: "Gran árbol de bosque tropical con raíces tablares en la base y copa frondosa rodeado de palmas y vegetación densa."
+      },
+      {
+        id: "img-13",
+        src: "imag16.jpeg",
+        stationId: 5,
+        stationLabel: "Estación 5 · Sendero Bosque Camino de Cruces",
+        title: "Tronco y racimo de frutos/semillas en el bosque",
+        caption: "Tronco y denso racimo de frutos o semillas oscuras en el dosel/tronco del bosque tropical."
+      },
+      {
+        id: "img-14",
+        src: "imag17.jpeg",
+        stationId: 4,
+        stationLabel: "Estación 4 · Centro de Rescate de Perezosos",
+        title: "Perezoso suspendido en rama entre el follaje",
+        caption: "Perezoso colgado de una rama en medio del follaje arbóreo durante la observación de fauna silvestre."
+      },
+      {
+        id: "img-15",
+        src: "imag18.jpeg",
+        stationId: 4,
+        stationLabel: "Estación 4 · Centro de Rescate de Perezosos",
+        title: "Acceso escalonado y señalización del centro de rescate",
+        caption: "Escalinata con barandas verdes, cartel informativo de rescate de perezosos y abundante vegetación ornamental y tropical."
+      },
+      {
+        id: "img-16",
+        src: "imag20.jpeg",
+        stationId: 5,
+        stationLabel: "Estación 5 · Sendero Bosque Camino de Cruces",
+        title: "Recorrido grupal por el sendero boscoso",
+        caption: "Grupo avanzando por el sendero con borde de concreto y áreas verdes a los lados bajo un alto dosel arbóreo."
+      }
+    ];
+
+    // =========================================================================
+    // CONTENIDO DE LAS 6 ESTACIONES CON OPINIÓN, ANÁLISIS E INVESTIGACIÓN
+    // =========================================================================
+    const STATIONS_DATA = [
+      {
+        id: 1,
+        code: "ESTACIÓN 1",
+        title: "Sendero Interpretativo",
+        subtitle: "Señalización ambiental, geografía del bosque tropical e identidad territorial",
+        activity: "Registrar en el Wiki la información transmitida por la señalización interpretativa y documentar cómo esta contribuye a la identidad territorial de Panamá, acompañada de fotografías propias del sendero.",
+        research: {
+          title: "Investigación — Sendero Interpretativo e Identidad Territorial de Panamá",
+          summary: "En la geografía y la educación ambiental de Panamá, los senderos interpretativos en bosques húmedos tropicales cumplen la función de convertir el recorrido en un aula y espacio de observación científica y ciudadana, articulando el inventario de flora y fauna con la valoración del entorno natural. Al señalar especies, microhábitats y procesos ecológicos dentro del istmo —un territorio caracterizado por su posición puente entre América del Norte y del Sur, su diversidad biológica y sus corredores naturales—, la señalización interpretativa ayuda a que el visitante comprenda el espacio geográfico no solo como un lugar de paso, sino como parte viva de la identidad territorial y del patrimonio natural que debe conservarse."
+        },
+        analysisHeading: "Preguntas de análisis:",
+        questions: [
+          {
+            q: "¿Qué papel cumple la geografía en la interpretación de la biodiversidad observada?",
+            a: "En mi opinión, la geografía es clave para entender por qué encontramos esta biodiversidad aquí y no en otro lugar: me permite relacionar el clima cálido y húmedo, la vegetación exuberante —como el árbol de gran porte con raíces tablares—, los suelos y la posición estratégica del istmo de Panamá como puente biológico entre América del Norte y América del Sur. Al observar el sendero, entiendo que cada especie responde a condiciones ambientales concretas de humedad, sombra y microhábitat."
+          },
+          {
+            q: "¿Cómo se relaciona la señalización con la identidad territorial de Panamá?",
+            a: "Considero que los paneles y rótulos interpretativos ayudan a conectar al visitante con el territorio panameño al explicar procesos biológicos y normativos —como los permisos ambientales y el cuidado de la flora y fauna— en un espacio de gran valor ecológico. Esto refuerza nuestra identidad como país megadiverso y nos recuerda la responsabilidad de proteger el entorno natural que forma parte de nuestra historia y paisaje."
+          },
+          {
+            q: "¿Qué datos deberían registrarse para un inventario geográfico nacional?",
+            a: "Desde mi observación de campo, para un inventario geográfico nacional registraría la ubicación o sector exacto del sendero, el tipo de cobertura vegetal y humedad del entorno, las especies o señales biológicas identificadas, el estado físico y la claridad de la señalización educativa, así como las fotografías propias tomadas en el sitio."
+          }
+        ]
+      },
+      {
+        id: 2,
+        code: "ESTACIÓN 2",
+        title: "Mariposario",
+        subtitle: "Observación de lepidópteros, alimentación en el recinto y fauna asociada",
+        activity: "Identificar especies observadas y subir al Wiki una ficha descriptiva con fotografías originales, destacando su valor como recurso natural y educativo.",
+        analysisHeading: "Preguntas de análisis:",
+        questions: [
+          {
+            q: "¿Qué especies representan la riqueza natural del país?",
+            a: "Durante mi recorrido observé mariposas de patrones muy llamativos, como la mariposa verde y negra tipo malachite (Siproeta stelenes) alimentándose en las rodajas de piña sobre la mesa de madera y una mariposa naranja y negra con manchas claras cerca del suelo, además de fauna asociada como la iguana verde bajo malla. Para mí, estas especies ilustran la variedad cromática y ecológica de la fauna tropical panameña y su papel en los ecosistemas."
+          },
+          {
+            q: "¿Cómo contribuye este recurso a la educación ambiental y a la identidad nacional?",
+            a: "A mi juicio, el mariposario facilita observar de cerca cómo se alimentan y comportan las mariposas —algo que también registré en mi video video_1.mp4—, convirtiendo una visita recreativa en una experiencia educativa directa. Valorar esta riqueza biológica fortalece el orgullo y el compromiso con la conservación de la naturaleza de Panamá."
+          },
+          {
+            q: "¿Qué información debería sistematizarse para estudios geográficos?",
+            a: "Yo sistematizaría el tipo de mariposa o especie observada, su comportamiento (como alimentarse de fruta o descansar en el suelo o vegetación), las condiciones del recinto (sombra, humedad, ventilación), el sitio o estación del recorrido y el registro fotográfico y audiovisual correspondiente."
+          }
+        ]
+      },
+      {
+        id: 3,
+        code: "ESTACIÓN 3",
+        title: "Ranario",
+        subtitle: "Ciclo de metamorfosis, anfibios de colores contrastantes y regulación ambiental",
+        activity: "Documentar en el Wiki los datos sobre conservación y educación ambiental transmitidos en el espacio, complementados con fotografías de las especies y la infraestructura educativa.",
+        research: {
+          title: "Investigación — Conservación y Educación Ambiental en Ranarios y Anfibios de Panamá",
+          summary: "En Panamá, los espacios dedicados a la conservación y exhibición de anfibios —incluidos los zoocriaderos regulados bajo autorización ambiental de la autoridad competente y proyectos de rescate de anfibios— cumplen un rol clave en la educación ambiental y la preservación de especies sensibles a cambios en el hábitat y la humedad. Documentar su ciclo de vida (como la metamorfosis), su ecología y las normas que regulan su manejo ayuda a sensibilizar a la población sobre la vulnerabilidad de los anfibios y la importancia de proteger tanto las especies como los ecosistemas donde habitan."
+        },
+        analysisHeading: "Preguntas de análisis:",
+        questions: [
+          {
+            q: "¿Qué datos sobre conservación se transmiten en este espacio?",
+            a: "En esta estación me llamó mucho la atención el panel de 'Frog Metamorphosis (Metamorfosis de la rana)' junto con la constancia del permiso de zoocriadero de mariposas y ranas aprobado por ANAM, además de la observación de la rana dardo venenosa azul con manchas oscuras y del anfibio de tonos cobrizos/marrones sobre la hojarasca. Para mí, esto transmite la importancia de conocer el ciclo biológico completo de los anfibios y cumplir con regulaciones ambientales formales para su manejo."
+          },
+          {
+            q: "¿Cómo se relaciona la fauna con los ecosistemas nacionales?",
+            a: "En mi análisis, los anfibios están estrechamente ligados a los ambientes húmedos y a la calidad del agua y del microclima, ya que atraviesan etapas sensibles desde el huevo y el renacuajo hasta la etapa adulta. Su presencia y cuidado reflejan el equilibrio ecológico de los ambientes tropicales de Panamá."
+          },
+          {
+            q: "¿Qué información puede integrarse en un sistema de gestión geográfica?",
+            a: "En un sistema de gestión geográfica integraría la ubicación de las áreas de exhibición o zoocriadero, las especies registradas (como la rana azul con manchas oscuras y el anfibio en hojarasca), los datos del permiso ambiental y la información educativa asociada, junto con las fotografías de respaldo."
+          }
+        ]
+      },
+      {
+        id: 4,
+        code: "ESTACIÓN 4",
+        title: "Centro de Rescate de Perezosos",
+        subtitle: "Manejo de fauna rescatada, murales educativos y turismo responsable",
+        activity: "Registrar en el Wiki los procesos de rescate y rehabilitación observados, explicando su aporte a la conservación y al turismo responsable, con evidencia fotográfica propia.",
+        research: {
+          title: "Investigación — Procesos de Rescate y Rehabilitación, Conservación y Turismo Responsable",
+          summary: "En Panamá, los procesos de rescate y rehabilitación de fauna silvestre —como perezosos, aves rapaces y otros animales afectados por desplazamientos urbanos, accidentes o intervenciones humanas— involucran la alerta ciudadana, la atención veterinaria y nutricional, la recuperación física y la coordinación con centros, refugios y autoridades ambientales. Su aporte a la conservación radica en reducir el impacto de las amenazas antrópicas y recuperar individuos vulnerables, mientras que en el turismo responsable fomentan prácticas éticas: observar sin manipular ni perturbar la fauna, valorar los esfuerzos de rehabilitación y educar a los visitantes sobre la coexistencia con la vida silvestre."
+        },
+        analysisHeading: "Preguntas de análisis:",
+        questions: [
+          {
+            q: "¿Qué información se genera sobre el manejo de especies?",
+            a: "A partir de lo observado —como el rótulo del Centro de Rescate y Rehabilitación de Perezosos aprobado por el Ministerio de Ambiente, el perezoso suspendido en una rama entre el follaje, el acceso escalonado con señalización, el mural de perezoso y el afiche del Gavilán Zancón (Rupornis magnirostris) atendido en el Refugio de Vida Silvestre Jason—, entiendo que el manejo de fauna implica atender animales afectados por incidentes o amenazas, brindarles cuidados y rehabilitación, y comunicar su historia para prevenir daños futuros."
+          },
+          {
+            q: "¿Cómo contribuye este centro a la conservación y al turismo responsable?",
+            a: "En mi opinión, estos espacios aportan a la conservación al dar una segunda oportunidad a animales vulnerables y educar a quienes visitan el lugar sobre el impacto humano. Asimismo, promueven un turismo responsable porque orientan al visitante a respetar la fauna silvestre y a valorar las acciones de rescate y rehabilitación."
+          },
+          {
+            q: "¿Qué datos deberían documentarse para fines educativos y geográficos?",
+            a: "Documentaría la especie o caso de fauna, el contexto del incidente o recuperación descrito en el material informativo, el lugar donde se ubica el registro o centro, el mensaje educativo dirigido al público y mis fotografías de campo como evidencia visual."
+          }
+        ]
+      },
+      {
+        id: 5,
+        code: "ESTACIÓN 5",
+        title: "Sendero Bosque Camino de Cruces",
+        subtitle: "Memoria histórica del tránsito istmeño, bosque y organización territorial",
+        activity: "Subir al Wiki un registro de los elementos históricos y naturales encontrados en el sendero, relacionándolos con la historia territorial y la división político-administrativa de Panamá, acompañado de fotografías originales.",
+        analysisHeading: "Preguntas de análisis:",
+        questions: [
+          {
+            q: "¿Qué elementos históricos y naturales pueden documentarse para la geografía nacional?",
+            a: "Desde mi perspectiva geográfica, en un sendero vinculado al Camino de Cruces y al bosque tropical deben documentarse tanto los vestigios o referencias históricas del paso transístmico como los componentes naturales del bosque (cobertura arbórea, racimos de frutos/semillas, senderos, humedad, suelo y fauna). Integrar ambos aspectos permite leer el paisaje como un archivo vivo."
+          },
+          {
+            q: "¿Cómo se relaciona este sendero con la historia territorial y la división político-administrativa de Panamá?",
+            a: "Para mí, este corredor resume la vocación de tránsito histórica de Panamá, donde las rutas terrestres y fluviales articularon el intercambio entre vertientes y marcaron la organización del espacio. Comprender esta conexión ayuda a explicar cómo se han estructurado y administrado históricamente los territorios del eje transitista panameño."
+          },
+          {
+            q: "¿Qué datos sobre accesibilidad y conservación deberían registrarse?",
+            a: "Registraría las condiciones de acceso y transitabilidad del sendero —incluyendo el avance grupal por el camino y el estado del piso y bordes—, los elementos naturales observados y las fotografías tomadas en cada punto."
+          }
+        ]
+      },
+      {
+        id: 6,
+        code: "ESTACIÓN 6",
+        title: "Corredor Ferroviario de Gamboa",
+        subtitle: "Infraestructura de transporte, conectividad territorial y análisis del Módulo II",
+        activity: "Elaborar en el Wiki un análisis de la infraestructura ferroviaria, registrando variables de accesibilidad, seguridad y valor histórico, complementado con fotografías propias del corredor.",
+        research: {
+          title: "Investigación — Corredor Ferroviario de Panamá y Gamboa: Historia, Accesibilidad y Seguridad",
+          summary: "El Ferrocarril de Panamá (construido entre 1850 y 1855 a lo largo de unos 77 kilómetros entre el Atlántico y el Pacífico, y posteriormente adaptado y modernizado en su relación con el Canal de Panamá) constituye un hito histórico y logístico del transporte transístmico. En un análisis territorial en el sector de Gamboa, la accesibilidad se relaciona con las vías de conexión, estaciones/puntos de acceso y su articulación con la red vial y el entorno local; la seguridad depende de respetar las franjas y normas operativas de una vía férrea activa, la señalización y las condiciones del terreno; y su valor histórico radica en su papel pionero en la conectividad interoceánica y en su vínculo con la dinámica geográfica de la cuenca del Canal."
+        },
+        analysisHeading: "Relación con el Módulo II — Analizar:",
+        questions: [
+          {
+            q: "¿Qué variables deben registrarse para evaluar la accesibilidad y seguridad del corredor ferroviario?",
+            a: "En mi opinión, para evaluar accesibilidad y seguridad registraría los puntos de acceso y cruces cercanos, las condiciones del entorno y superficie de tránsito (como los rieles sobre balasto y las franjas de vegetación a los lados), la visibilidad, la señalización y delimitaciones de seguridad, y los factores físicos del terreno que influyen en el desplazamiento seguro."
+          },
+          {
+            q: "¿Qué información turística y geográfica puede documentarse sobre la infraestructura y su valor histórico?",
+            a: "Documentaría la ubicación estratégica del corredor en el sector de Gamboa y su vínculo con la historia del transporte interoceánico en Panamá, destacando su valor paisajístico y cultural como infraestructura emblemática que acompaña la dinámica geográfica del área."
+          },
+          {
+            q: "¿Qué indicadores de uso y percepción del visitante deberían recopilarse en esta estación?",
+            a: "Yo recopilaría la frecuencia y tipos de uso observados en el corredor, la facilidad de orientación y acceso para el visitante, la percepción de seguridad en el entorno y el interés o valoración que genera la infraestructura dentro de la gira."
+          },
+          {
+            q: "¿Cómo puede integrarse esta información en un sistema de gestión geográfica nacional?",
+            a: "Puede integrarse georreferenciando el trazado del corredor y los puntos observados en campo, asociando a cada registro atributos de accesibilidad, seguridad, valor histórico y fotografías, de modo que sirva para consultas y planificación territorial."
+          },
+          {
+            q: "¿Qué relación existe entre infraestructura ferroviaria y desarrollo territorial?",
+            a: "Desde mi punto de vista, la infraestructura ferroviaria impulsa el desarrollo territorial al facilitar la movilidad, conectar nodos estratégicos y estructurar actividades económicas y de servicios a lo largo de su corredor, siempre que se planifique con criterios de seguridad y respeto ambiental."
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // ESTADO Y RENDERIZADO
+    // =========================================================================
+    let state = {
+      galleryFilter: "ALL"
+    };
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function getPhotosByStation(stationId) {
+      return BASE_PHOTOS.filter((p) => p.stationId === stationId);
+    }
+
+    function getAllPhotos() {
+      return [...BASE_PHOTOS];
+    }
+
+    function renderStations() {
+      const container = document.getElementById("stations-container");
+      if (!container) return;
+
+      container.innerHTML = STATIONS_DATA.map((st) => {
+        const stationPhotos = getPhotosByStation(st.id);
+
+        const researchHtml = st.research
+          ? `
+            <div class="rounded-xl bg-dorado-50 border border-dorado-200 p-4 mb-5">
+              <span class="block text-[11px] font-extrabold uppercase tracking-wider text-dorado-700 mb-1">
+                ${escapeHtml(st.research.title)}
+              </span>
+              <p class="text-xs sm:text-sm text-slate-800 leading-relaxed">
+                ${escapeHtml(st.research.summary)}
+              </p>
+            </div>
+          `
+          : "";
+
+        const questionsHtml = st.questions
+          .map(
+            (item, idx) => `
+            <div class="rounded-xl border border-arena-200 bg-arena-50/70 p-4">
+              <p class="font-bold text-sm text-[#064e3b] mb-2">
+                ${idx + 1}. ${escapeHtml(item.q)}
+              </p>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                ${escapeHtml(item.a)}
+              </p>
+            </div>
+          `
+          )
+          .join("");
+
+        const photosHtml =
+          stationPhotos.length > 0
+            ? `
+            <div class="mt-5 pt-5 border-t border-arena-200">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-selva-800 mb-3">
+                Evidencia fotográfica de esta estación
+              </h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                ${stationPhotos
+                  .map(
+                    (photo) => `
+                  <figure class="rounded-xl border border-arena-200 bg-arena-50 overflow-hidden flex flex-col">
+                    <img
+                      src="${escapeHtml(photo.src)}"
+                      alt="${escapeHtml(photo.title)}"
+                      onerror="this.onerror=null;this.src='https://placehold.co/800x500/064e3b/fef3c7?text=Evidencia+de+Campo';"
+                      class="w-full h-44 object-cover"
+                    />
+                    <figcaption class="p-3">
+                      <div class="font-bold text-xs text-slate-900">${escapeHtml(photo.title)}</div>
+                      <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">${escapeHtml(photo.caption)}</p>
+                    </figcaption>
+                  </figure>
+                `
+                  )
+                  .join("")}
+              </div>
+            </div>
+          `
+            : "";
+
+        return `
+          <section id="estacion-${st.id}" class="bg-white rounded-2xl border border-arena-200 shadow-sm p-5 sm:p-6">
+            <div class="pb-4 mb-4 border-b border-arena-200">
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-selva-100 text-selva-900 text-[11px] font-extrabold uppercase tracking-wider mb-1.5">
+                ${escapeHtml(st.code)}
+              </span>
+              <h2 class="font-serif text-xl sm:text-2xl font-bold text-slate-900">
+                ${escapeHtml(st.title)}
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+                ${escapeHtml(st.subtitle)}
+              </p>
+            </div>
+
+            <div class="rounded-xl bg-selva-50 border border-selva-200/80 p-3.5 mb-5">
+              <span class="block text-[11px] font-extrabold uppercase tracking-wider text-selva-800 mb-1">
+                Actividad registrada en el Wiki
+              </span>
+              <p class="text-xs sm:text-sm text-slate-800 leading-relaxed">
+                ${escapeHtml(st.activity)}
+              </p>
+            </div>
+
+            ${researchHtml}
+
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-dorado-700 mb-3">
+              ${escapeHtml(st.analysisHeading)}
+            </h3>
+
+            <div class="space-y-3">
+              ${questionsHtml}
+            </div>
+
+            ${photosHtml}
+          </section>
+        `;
+      }).join("");
+    }
+
+    function setGalleryFilter(filterVal) {
+      state.galleryFilter = filterVal;
+      renderGallery();
+    }
+
+    function renderGallery() {
+      const filterBar = document.getElementById("gallery-filters");
+      const grid = document.getElementById("gallery-grid");
+      if (!filterBar || !grid) return;
+
+      const filterOptions = [
+        { key: "ALL", label: "Todas las fotos" },
+        ...STATIONS_DATA.map((s) => ({ key: String(s.id), label: `${s.code} · ${s.title}` }))
+      ];
+
+      filterBar.innerHTML = filterOptions
+        .map((opt) => {
+          const active = String(state.galleryFilter) === opt.key;
+          return `
+            <button
+              type="button"
+              onclick="setGalleryFilter('${opt.key}')"
+              class="px-3 py-1.5 rounded-xl text-xs font-bold transition shrink-0 ${
+                active
+                  ? "bg-[#064e3b] text-white"
+                  : "bg-arena-100 text-slate-700 hover:bg-selva-100 border border-arena-200"
+              }"
+            >
+              ${opt.label}
+            </button>
+          `;
+        })
+        .join("");
+
+      const allPhotos = getAllPhotos();
+      const filtered =
+        state.galleryFilter === "ALL"
+          ? allPhotos
+          : allPhotos.filter((p) => String(p.stationId) === String(state.galleryFilter));
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full p-8 text-center rounded-xl bg-arena-50 border border-arena-200 text-sm text-slate-600">
+            No hay fotografías registradas bajo este filtro todavía.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map(
+          (photo) => `
+          <figure class="rounded-xl border border-arena-200 bg-arena-50 overflow-hidden shadow-xs flex flex-col">
+            <div class="bg-slate-900/5">
+              <img
+                src="${escapeHtml(photo.src)}"
+                alt="${escapeHtml(photo.title)}"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/064e3b/fef3c7?text=Evidencia+de+Campo';"
+                class="w-full h-52 object-cover"
+              />
+            </div>
+            <figcaption class="p-3.5 flex-1 flex flex-col justify-between gap-2">
+              <div>
+                <span class="inline-block px-2 py-0.5 rounded bg-selva-100 text-selva-900 text-[10px] font-extrabold uppercase mb-1.5">
+                  ${escapeHtml(photo.stationLabel)}
+                </span>
+                <div class="font-bold text-xs sm:text-sm text-slate-900">${escapeHtml(photo.title)}</div>
+                <p class="text-xs text-slate-600 mt-1 leading-relaxed">${escapeHtml(photo.caption)}</p>
+              </div>
+            </figcaption>
+          </figure>
+        `
+        )
+        .join("");
+    }
+
+    renderStations();
+    renderGallery();
+  </script>
+</body>
+</html>
