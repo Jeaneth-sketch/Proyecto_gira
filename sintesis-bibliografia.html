@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Síntesis y Bibliografía — Mi Bitácora de Campo Wiki</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    // Configuración de paleta cromática: verde selva profundo, esmeralda, dorado cálido y arena
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Merriweather', 'serif'],
+          },
+          colors: {
+            selva: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+              950: '#14532d',
+            },
+            dorado: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+            },
+            arena: {
+              50: '#faf8f2',
+              100: '#f3efe2',
+              200: '#e6dec8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-arena-50 text-[#0f172a] font-sans antialiased selection:bg-selva-200 selection:text-selva-900">
+
+  <!-- Encabezado de Bitácora Personal Wiki -->
+  <header class="sticky top-0 z-40 bg-[#064e3b] text-white border-b border-selva-800 shadow-lg no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <!-- Identidad de la Bitácora -->
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-selva-500 to-dorado-500 p-0.5 shadow-md shrink-0">
+            <div class="w-full h-full bg-[#064e3b] rounded-[14px] flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-dorado-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-md bg-dorado-500/20 border border-dorado-400/40 text-dorado-300 text-[10px] font-extrabold uppercase tracking-widest">
+                Bitácora Personal Wiki · Autor Ilena Sánchez
+              </span>
+              <span class="hidden sm:inline text-xs text-selva-200">Summit Rainforest · Gamboa · Camino de Cruces</span>
+            </div>
+            <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-white leading-tight mt-0.5">
+              Síntesis y Bibliografía — Geografía y Patrimonio Territorial de Panamá
+            </h1>
+          </div>
+        </div>
+
+        <!-- Acciones rápidas -->
+        <div class="flex flex-wrap items-center gap-2">
+          <a
+            href="index.html"
+            class="px-3.5 py-2 rounded-xl bg-dorado-500 hover:bg-dorado-400 text-[#064e3b] font-extrabold text-xs transition flex items-center gap-1.5"
+          >
+            <span>← Volver a la Página Principal</span>
+          </a>
+          <button
+            onclick="window.print()"
+            class="px-3.5 py-2 rounded-xl bg-selva-950/70 hover:bg-selva-800 text-selva-100 border border-selva-700 font-bold text-xs transition flex items-center gap-1.5"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span>Imprimir / PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mismo menú de navegación para volver a la página principal -->
+      <nav class="flex items-center gap-1.5 overflow-x-auto pt-3 mt-3 border-t border-selva-800/80 text-xs">
+        <a href="./inicio.html" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          🏠 Inicio
+        </a>
+        Ficha Personal
+        </a>
+        <a href="index.html#estacion-1" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 1 · Sendero
+        </a>
+        <a href="index.html#estacion-2" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 2 · Mariposario
+        </a>
+        <a href="index.html#estacion-3" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 3 · Ranario
+        </a>
+        <a href="index.html#estacion-4" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 4 · Perezosos
+        </a>
+        <a href="index.html#estacion-5" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 5 · Camino de Cruces
+        </a>
+        <a href="index.html#estacion-6" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 6 · Corredor Férreo
+        </a>
+        <a href="index.html#galeria-evidencia" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          📷 Galería de Evidencia
+        </a>
+        <a href="sintesis-bibliografia.html" class="px-3 py-1.5 rounded-lg bg-dorado-500/20 border border-dorado-400/40 text-dorado-300 font-bold hover:bg-dorado-500/30 transition shrink-0">
+          📚 Síntesis y Bibliografía
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8">
+
+    <!-- 1. ANÁLISIS DE LA INFORMACIÓN SINTETIZADA (FONDO VERDE SELVA + IMAGEN AL LADO) -->
+    <section id="analisis-sintesis" class="bg-selva-50 rounded-2xl border border-selva-200 shadow-sm p-5 sm:p-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+        <div class="md:col-span-2">
+          <div class="pb-4 mb-4 border-b border-selva-200">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-selva-700 block">
+              Sección 1 · Síntesis Integrada
+            </span>
+            <h2 class="font-serif text-xl sm:text-2xl font-bold text-selva-950">
+              Análisis de la Información Sintetizada
+            </h2>
+            <p class="text-xs sm:text-sm text-selva-800/80 mt-0.5">
+              Integración geográfica, ecológica, histórica y de infraestructura a partir de lo investigado y observado en campo.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-sm text-slate-700 leading-relaxed">
+            <p>
+              Al sintetizar la información investigada y registrada en el recorrido por el sector de Gamboa, Summit Rainforest y el eje del Camino de Cruces, se evidencia que el territorio panameño opera como un espacio donde convergen dinámicas naturales y procesos históricos de conectividad. Por un lado, la interpretación ambiental en senderos y áreas boscosas permite vincular la biodiversidad tropical —desde árboles de gran porte y especies de mariposas hasta anfibios sensibles a los microhábitats húmedos— con la identidad territorial del país como puente biológico y espacio de conservación.
+            </p>
+            <p>
+              Por otro lado, el análisis de los espacios de manejo y conservación —como el ranario con su enfoque en el ciclo de vida y la regulación ambiental, y los centros y refugios dedicados al rescate y rehabilitación de fauna silvestre como perezosos y aves rapaces— muestra cómo la educación ambiental y la gestión responsable buscan mitigar presiones humanas y promover una relación más respetuosa entre visitantes y vida silvestre.
+            </p>
+            <p>
+              Finalmente, el estudio del corredor ferroviario en el contexto de Gamboa y del tránsito istmeño conecta la memoria histórica del transporte interoceánico con variables actuales de accesibilidad, seguridad y planificación territorial, demostrando que la infraestructura y el entorno natural deben analizarse de manera articulada.
+            </p>
+          </div>
+        </div>
+
+        <figure class="md:col-span-1 rounded-xl border border-selva-200 bg-white overflow-hidden shadow-xs">
+          <img
+            src="imag15.jpeg"
+            alt="Árbol de gran porte con raíces tablares y dosel boscoso"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x500/064e3b/fef3c7?text=Evidencia+de+Campo';"
+            class="w-full h-56 md:h-64 object-cover"
+          />
+          <figcaption class="p-3 text-xs text-slate-600 leading-relaxed">
+            <span class="font-bold text-selva-900 block mb-0.5">Bosque y Dosel Tropical</span>
+            Árbol de gran porte con raíces tablares y cobertura arbórea observada durante el recorrido de campo.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. CONCLUSIÓN -->
+    <section id="conclusion" class="bg-white rounded-2xl border border-arena-200 shadow-sm p-5 sm:p-6">
+      <div class="pb-4 mb-4 border-b border-arena-200">
+        <span class="text-[11px] font-extrabold uppercase tracking-widest text-dorado-700 block">
+          Sección 2 · Cierre Analítico
+        </span>
+        <h2 class="font-serif text-xl sm:text-2xl font-bold text-slate-900">
+          Conclusión
+        </h2>
+      </div>
+
+      <p class="text-sm text-slate-700 leading-relaxed">
+        En conclusión, el trabajo de campo y la investigación documental confirman que la geografía de Panamá no se limita a la descripción de lugares o rutas, sino que permite comprender cómo interactúan los ecosistemas tropicales, la memoria histórica del tránsito istmeño, las normas de conservación y las infraestructuras de transporte en un mismo territorio. Documentar estos elementos con rigor, criterio propio y evidencia visual fortalece la lectura territorial y el valor educativo del registro en el Wiki.
+      </p>
+    </section>
+
+    <!-- 3. RECOMENDACIÓN -->
+    <section id="recomendacion" class="bg-white rounded-2xl border border-arena-200 shadow-sm p-5 sm:p-6">
+      <div class="pb-4 mb-4 border-b border-arena-200">
+        <span class="text-[11px] font-extrabold uppercase tracking-widest text-selva-700 block">
+          Sección 3 · Orientaciones Prácticas
+        </span>
+        <h2 class="font-serif text-xl sm:text-2xl font-bold text-slate-900">
+          Recomendación
+        </h2>
+      </div>
+
+      <div class="space-y-3 text-sm text-slate-700 leading-relaxed">
+        <p>
+          Se recomienda que futuros registros de campo y aportes al Wiki mantengan una sistematización clara de los datos geográficos y ambientales de cada punto —ubicación, tipo de entorno, condiciones de accesibilidad y seguridad, y evidencia fotográfica identificada—, priorizando siempre el respeto a las normas de seguridad, el cuidado de la fauna silvestre y las prácticas de turismo responsable.
+        </p>
+        <p>
+          Asimismo, es aconsejable complementar la observación directa con fuentes institucionales y académicas verificables sobre biodiversidad, áreas protegidas, manejo de fauna y evolución histórica del transporte en Panamá, de modo que cada análisis combine la experiencia de campo con un respaldo conceptual sólido.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. REFLEXIÓN CONJUNTA -->
+    <section id="reflexion-conjunta" class="bg-white rounded-2xl border border-arena-200 shadow-sm p-5 sm:p-6">
+      <div class="pb-4 mb-4 border-b border-arena-200">
+        <span class="text-[11px] font-extrabold uppercase tracking-widest text-dorado-700 block">
+          Sección 4 · Mirada Integradora
+        </span>
+        <h2 class="font-serif text-xl sm:text-2xl font-bold text-slate-900">
+          Reflexión Conjunta
+        </h2>
+      </div>
+
+      <p class="text-sm text-slate-700 leading-relaxed">
+        La reflexión conjunta entre la observación en campo, la investigación temática y la escritura en primera persona permite unir la sensibilidad ante el entorno natural y cultural con el análisis crítico propio de la geografía. Observar un sendero interpretativo, un espacio de educación sobre anfibios, un centro de rescate de fauna o una vía férrea histórica cobra mayor sentido cuando se relaciona con el bienestar de los ecosistemas, la seguridad de quienes recorren el espacio y el legado territorial que compartimos como sociedad.
+      </p>
+    </section>
+
+    <!-- 5. BIBLIOGRAFÍA EN FORMATO APA (FONDO DORADO + IMAGEN AL LADO) -->
+    <section id="bibliografia-apa" class="bg-dorado-50 rounded-2xl border border-dorado-200 shadow-sm p-5 sm:p-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+        <div class="md:col-span-2">
+          <div class="pb-4 mb-4 border-b border-dorado-200">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-dorado-700 block">
+              Sección 5 · Referencias
+            </span>
+            <h2 class="font-serif text-xl sm:text-2xl font-bold text-slate-900">
+              Bibliografía en Formato APA
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              Referencias consultadas y vinculadas al contexto temático de la gira de campo (APA 7.ª edición).
+            </p>
+          </div>
+
+          <ul class="space-y-3.5 text-sm text-slate-700 leading-relaxed pl-5 list-disc">
+            <li>
+              Autoridad Nacional del Ambiente de Panamá. (2011). <em>Resolución No. DAPVS-DBVS. 16.2011 del 20 de octubre de 2011: Permiso de zoocriadero de mariposas y ranas</em>. Dirección de Áreas Protegidas y Vida Silvestre.
+            </li>
+            <li>
+              Ministerio de Ambiente de Panamá. (2021). <em>Resolución DAPB NO. 0148-2021 del 28 de octubre de 2021</em>. Ministerio de Ambiente.
+            </li>
+            <li>
+              Ministerio de Ambiente de Panamá. (s. f.). <em>Áreas protegidas, biodiversidad y gestión ambiental de Panamá</em>. <a href="https://www.miambiente.gob.pa/" target="_blank" rel="noopener noreferrer" class="text-selva-700 underline hover:text-selva-900">https://www.miambiente.gob.pa/</a>
+            </li>
+            <li>
+              Autoridad del Canal de Panamá. (s. f.). <em>Historia del Canal de Panamá, Camino de Cruces y Ferrocarril de Panamá</em>. <a href="https://pancanal.com/" target="_blank" rel="noopener noreferrer" class="text-selva-700 underline hover:text-selva-900">https://pancanal.com/</a>
+            </li>
+            <li>
+              Panama Canal Railway Company. (s. f.). <em>Panama Canal Railway: History and operations</em>. <a href="https://www.panarail.com/" target="_blank" rel="noopener noreferrer" class="text-selva-700 underline hover:text-selva-900">https://www.panarail.com/</a>
+            </li>
+            <li>
+              Smithsonian Tropical Research Institute. (s. f.). <em>Biodiversity and ecology of Panama</em>. <a href="https://stri.si.edu/" target="_blank" rel="noopener noreferrer" class="text-selva-700 underline hover:text-selva-900">https://stri.si.edu/</a>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="md:col-span-1 rounded-xl border border-dorado-200 bg-white overflow-hidden shadow-xs">
+          <img
+            src="imag12.jpeg"
+            alt="Rótulo del Centro de Rescate y Rehabilitación de Perezosos"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x500/064e3b/fef3c7?text=Evidencia+de+Campo';"
+            class="w-full h-56 md:h-64 object-cover"
+          />
+          <figcaption class="p-3 text-xs text-slate-600 leading-relaxed">
+            <span class="font-bold text-dorado-700 block mb-0.5">Respaldo Normativo y de Campo</span>
+            Señalización del Centro de Rescate y Rehabilitación de Perezosos con aprobación del Ministerio de Ambiente.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="border-t border-arena-200 bg-white py-6 mt-10 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div class="font-bold text-[#064e3b]">
+        Mi Bitácora de Campo Personal Wiki · Geografía de Panamá
+      </div>
+      <div>
+        Summit Rainforest · Gamboa · Camino de Cruces · Corredor Ferroviario
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio — Wiki Gira de Campo · Geografía de Panamá</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Merriweather', 'serif'],
+          },
+          colors: {
+            selva: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+              950: '#14532d',
+            },
+            dorado: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+            },
+            arena: {
+              50: '#faf8f2',
+              100: '#f3efe2',
+              200: '#e6dec8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-arena-50 text-[#0f172a] font-sans antialiased selection:bg-selva-200 selection:text-selva-900">
+
+  <!-- Encabezado de Bitácora Personal Wiki -->
+  <header class="sticky top-0 z-40 bg-[#064e3b] text-white border-b border-selva-800 shadow-lg no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <!-- Identidad de la Bitácora -->
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-selva-500 to-dorado-500 p-0.5 shadow-md shrink-0">
+            <div class="w-full h-full bg-[#064e3b] rounded-[14px] flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-dorado-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-md bg-dorado-500/20 border border-dorado-400/40 text-dorado-300 text-[10px] font-extrabold uppercase tracking-widest">
+                Bitácora Personal Wiki · Autor Ilena Sánchez
+              </span>
+              <span class="hidden sm:inline text-xs text-selva-200">Summit Rainforest · Gamboa · Camino de Cruces</span>
+            </div>
+            <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-white leading-tight mt-0.5">
+              WIKI GIRA DE CAMPO — Geografía y Patrimonio Territorial de Panamá
+            </h1>
+          </div>
+        </div>
+
+        <!-- Acciones rápidas -->
+        <div class="flex flex-wrap items-center gap-2">
+          <a
+            href="./index.html"
+            class="px-3.5 py-2 rounded-xl bg-dorado-500 hover:bg-dorado-400 text-[#064e3b] font-extrabold text-xs transition flex items-center gap-1.5"
+          >
+            <span>Ir a las Estaciones →</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Menú de navegación general -->
+      <nav class="flex items-center gap-1.5 overflow-x-auto pt-3 mt-3 border-t border-selva-800/80 text-xs">
+        <a href="./inicio.html" class="px-3 py-1.5 rounded-lg bg-dorado-500/20 border border-dorado-400/40 text-dorado-300 font-bold hover:bg-dorado-500/30 transition shrink-0">
+          🏠 Inicio
+        </a>
+        <a href="./index.html#ficha-autor" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Ficha Personal
+        </a>
+        <a href="./index.html#estacion-1" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 1 · Sendero
+        </a>
+        <a href="./index.html#estacion-2" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 2 · Mariposario
+        </a>
+        <a href="./index.html#estacion-3" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 3 · Ranario
+        </a>
+        <a href="./index.html#estacion-4" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 4 · Perezosos
+        </a>
+        <a href="./index.html#estacion-5" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 5 · Camino de Cruces
+        </a>
+        <a href="./index.html#estacion-6" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          Est. 6 · Corredor Férreo
+        </a>
+        <a href="./index.html#galeria-evidencia" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          📷 Galería de Evidencia
+        </a>
+        <a href="./sintesis-bibliografia.html" class="px-3 py-1.5 rounded-lg bg-selva-950/60 hover:bg-selva-800 text-selva-100 font-semibold transition shrink-0">
+          📚 Síntesis y Bibliografía
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+    <!-- PORTADA CON IMAGEN DE FONDO -->
+    <section
+      class="relative rounded-3xl overflow-hidden border border-arena-200 shadow-xl min-h-[620px] flex items-center justify-center p-6 sm:p-10 text-white"
+      style="background-image: url('imag15.jpeg'); background-size: cover; background-position: center;"
+    >
+      <!-- Capa de contraste sobre la imagen de fondo -->
+      <div class="absolute inset-0 bg-gradient-to-br from-[#064e3b]/90 via-[#14532d]/85 to-slate-950/85"></div>
+
+      <!-- Tarjeta central de portada -->
+      <div class="relative z-10 w-full max-w-3xl rounded-2xl bg-black/45 backdrop-blur-xs border border-dorado-400/35 p-6 sm:p-9 shadow-2xl space-y-6">
+        <div class="text-center border-b border-white/15 pb-5">
+          <span class="inline-block px-3 py-1 rounded-full bg-dorado-500/20 border border-dorado-400/50 text-dorado-300 text-[11px] font-extrabold uppercase tracking-widest mb-3">
+            Portada Académica · Año lectivo 2026
+          </span>
+          <h2 class="font-serif text-2xl sm:text-4xl font-bold tracking-wide text-dorado-300">
+            WIKI GIRA DE CAMPO
+          </h2>
+          <div class="mt-3 space-y-1 text-sm sm:text-base font-semibold text-white">
+            <p>Universidad de Panamá</p>
+            <p>Facultad de Administración de Empresas y Contabilidad</p>
+            <p class="text-selva-200">Departamento de Geografía</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+          <div class="rounded-xl bg-white/10 border border-white/15 p-4 sm:col-span-2">
+            <span class="block text-[11px] font-extrabold uppercase tracking-wider text-dorado-300 mb-1">
+              Taller de campo
+            </span>
+            <p class="font-bold text-white text-base">
+              Geografía de Panamá (NCGE 0003)
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/10 border border-white/15 p-4">
+            <span class="block text-[11px] font-extrabold uppercase tracking-wider text-dorado-300 mb-1">
+              Estudiantes
+            </span>
+            <p class="font-semibold text-white">
+              Ilena Sánchez 8-1060-1560
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/10 border border-white/15 p-4">
+            <span class="block text-[11px] font-extrabold uppercase tracking-wider text-dorado-300 mb-1">
+              Profesora
+            </span>
+            <p class="font-semibold text-white">
+              Magister Viviana X. Bustamante G.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/10 border border-white/15 p-4">
+            <span class="block text-[11px] font-extrabold uppercase tracking-wider text-dorado-300 mb-1">
+              Fecha de la gira
+            </span>
+            <p class="font-semibold text-white">
+              13 de noviembre de 2026
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/10 border border-white/15 p-4">
+            <span class="block text-[11px] font-extrabold uppercase tracking-wider text-dorado-300 mb-1">
+              Fecha de entrega
+            </span>
+            <p class="font-semibold text-white">
+              01/12/2026
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/10 border border-white/15 p-4 sm:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="block text-[11px] font-extrabold uppercase tracking-wider text-dorado-300 mb-0.5">
+                Año lectivo
+              </span>
+              <p class="font-bold text-white">
+                2026
+              </p>
+            </div>
+            <a
+              href="./index.html"
+              class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-dorado-500 hover:bg-dorado-400 text-[#064e3b] font-extrabold text-xs sm:text-sm transition shadow-md"
+            >
+              Comenzar Bitácora →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUADROS DE OBJETIVOS GENERALES, OBJETIVOS ESPECÍFICOS Y UBICACIÓN GEOGRÁFICA -->
+    <section aria-label="Objetivos y Ubicación Geográfica" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Cuadro 1: Objetivos Generales -->
+      <div class="bg-selva-50 rounded-2xl border border-selva-200 shadow-sm p-5 sm:p-6 flex flex-col">
+        <div class="pb-3 mb-4 border-b border-selva-200">
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-selva-700 block">
+            Propósito de la Gira
+          </span>
+          <h2 class="font-serif text-lg sm:text-xl font-bold text-selva-950">
+            Objetivos Generales
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+          Analizar e interpretar en campo la relación entre la biodiversidad tropical, la identidad territorial, los procesos de conservación de fauna y las infraestructuras de transporte e historia del tránsito en Panamá, integrando la observación directa con el marco geográfico del taller de campo.
+        </p>
+      </div>
+
+      <!-- Cuadro 2: Objetivos Específicos -->
+      <div class="bg-white rounded-2xl border border-arena-200 shadow-sm p-5 sm:p-6 flex flex-col">
+        <div class="pb-3 mb-4 border-b border-arena-200">
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-dorado-700 block">
+            Metas por Estación
+          </span>
+          <h2 class="font-serif text-lg sm:text-xl font-bold text-slate-900">
+            Objetivos Específicos
+          </h2>
+        </div>
+        <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed pl-4 list-disc">
+          <li>Registrar la señalización interpretativa y su aporte a la identidad territorial en el sendero y el bosque.</li>
+          <li>Documentar especies observadas en el mariposario y el ranario, junto con su valor educativo y regulación ambiental.</li>
+          <li>Describir los procesos de rescate y rehabilitación de fauna silvestre y su vínculo con el turismo responsable.</li>
+          <li>Evaluar variables de accesibilidad, seguridad y valor histórico del corredor ferroviario y el entorno del Camino de Cruces.</li>
+        </ul>
+      </div>
+
+      <!-- Cuadro 3: Ubicación Geográfica -->
+      <div class="bg-dorado-50 rounded-2xl border border-dorado-200 shadow-sm p-5 sm:p-6 flex flex-col">
+        <div class="pb-3 mb-4 border-b border-dorado-200">
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-dorado-700 block">
+            Área de Estudio
+          </span>
+          <h2 class="font-serif text-lg sm:text-xl font-bold text-slate-900">
+            Ubicación Geográfica
+          </h2>
+        </div>
+        <div class="space-y-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <p>
+            <span class="font-bold text-slate-900">País y cuenca:</span> República de Panamá, en el sector de la cuenca del Canal de Panamá y el eje de tránsito interoceánico.
+          </p>
+          <p>
+            <span class="font-bold text-slate-900">Puntos del recorrido:</span> Summit Rainforest (sendero interpretativo, mariposario, ranario y centro de rescate de perezosos), Gamboa y el corredor del Camino de Cruces / corredor ferroviario.
+          </p>
+          <p>
+            <span class="font-bold text-slate-900">Entorno geográfico:</span> Bosque tropical húmedo con alta biodiversidad, rutas históricas de conexión entre vertientes y corredores de movilidad territorial.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="border-t border-arena-200 bg-white py-6 mt-10 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div class="font-bold text-[#064e3b]">
+        Wiki Gira de Campo · Universidad de Panamá
+      </div>
+      <div>
+        Geografía de Panamá (NCGE 0003) · Año lectivo 2026
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
